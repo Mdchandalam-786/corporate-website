@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+#nav .container-fluid .row{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items:center;
+
+}
+#nav2{
+    background-color: #232323;
+
+}
+#nav2 .container-fluid .row .col ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    text-transform:uppercase;
+}
+#nav2 .container-fluid .row .col ul li{
+    list-style-type:none;
+}
+#nav2 .container-fluid .row {
+    gap:400px;
+    display:grid;
+    justify-content:space-between;
+
+}
+#nav2{
+    margin:20px 0;
+}
+#nav2 .container-fluid .row .col ul{
+    height:60px;
+    align-items:center;
+    display:flex;
+    justify-content:space-around;
+    width:700px;
+}
+ button{
+    padding:10px 8px;
+    background-color:#e66300;;
+    color:white;
+    border:none;
+    margin:0 10px;
+    border-radius:10px;
+}
+#about .container .row{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+}
+#service .container .row .col{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+}
+#exp .container  .row{
+    background-color: #e66300;
+    padding:20px 30px;
+
+}
+#exp .container  .row .col .exp {
+    background-color:white;
+    height:100px;
+    width:330px;
+
+}
+#exp .container  .row .col{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+}
+#exp .container  .row .col .exp span{
+        font-weight:500;
+        font-size:20px;
+}
+#exp .container  .row .col .exp{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+}
+#Why-Choose-Us .container .row .col{
+    background-color:#232323;
+    margin-right:53px;
+}
+#Why-Choose-Us .container .row .col .Why-Choose-Us span:nth-child(1){
+    margin-left:150px;
+    color: #f16900;
+    font-weight: bold;
+    }
+#Why-Choose-Us .container .row .col .Why-Choose-Us p{
+    color:white;
+    text-align:justify;
+}
+#Why-Choose-Us .container .row .col .Why-Choose-Us h1{
+    margin-left:50px;
+    color:white;
+}
+#Why-Choose-Us .container .row {
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+}
+#Why-Choose-Us .container .row .col2 .img img{
+    width:400px;
+    height:400px;
+    margin-top:-25px;
+    margin-left:50px;
+    margin-bottom:50px;
+}
+#Why-Choose-Us .container .row .col .Why-Choose-Us{
+    margin-top:100px;
+    margin-left:50px;
+    width:500px;
+}
+#Why-Choose-Us .container .row .col2{
+    width:530px;
+    height:450px;
+    background-color: #e66300;
+}
+
+#Why-Choose-Us{
+    margin-top:100px;
+}
+#gallery .container .row .col .gallery img{
+    margin-top:20px;
+height:300px;
+width:300px;
+border-radius:10px;
+}
+#gallery .container .row .col .gallery {
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+}
+input{
+    border:none;
+}
+footer{
+    background-color: #232323;
+    margin-top:100px;
+}
+footer .container .row .col h2{
+    color:white;
+}
+footer .container .row .col p{
+    color: white;
+}
+footer .container .row .col h4{
+    color: white;
+}
+footer .container .row .col2 ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:400;
+    font-size:20px;
+}
+footer .container .row .col2 ul li a::before{
+    content:'+';
+    color: #e66300;
+    margin:20px;
+    font-weight:bolder;
+}
+footer .container .row .col2 ul li{
+    list-style-type:none;
+     margin:20px -20px;
+}
+footer .container .row {
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+}
+footer .container .row .col2 ul {
+   height:300px;
+   margin-top:40px;
+}
+footer .container .row .col2 h2{
+    color:white;
+}
+footer .container .row .col3 .important-link .link img{
+    height:70px;
+    width:70px;
+    border:2px groove rgb(43, 42, 42);
+}
+footer .container .row .col3 h2{
+    color:white;
+}
+footer .container .row .col3 .important-link .link{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    margin:15px 0;
+}
+footer .container .row .col3 .important-link .link span{
+    color:white;
+    font-weight:500;
+    margin-left:-50px;
+}
+footer .container .row .col3 .important-link{
+    margin-top:40px;
+}
+footer .container .row .col4 h2{
+    color:white;
+}
+footer .container .row .col4 .get-in-touch .touch p{
+    color:white;
+}
+footer .container .row .col4 .get-in-touch .touch{
+    margin-top:40px;
+    display:flex;
+    gap:20px;
+    align-items:start;
+}
+footer .container{
+    padding:30px;
+}
+footer .container .row p{
+    text-align:center;
+    color:white;
+      grid-column: span 4;
+
+}
+
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- bootstrap cdn link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+    <!-- font -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <!-- font-awesome -->
+  <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script> 
+</head>
+<body>
+    <!-- nav -->
+        <header>
+            <section id="nav">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col">
+                            <div class="logo">
+                                <img src="https://akfabricationworks.co.in/galll/Services-Img/logo.png" alt="logo" height="100px">
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="phone">
+                                <i class="material-icons" style="font-size:40px; color:transparent; -webkit-text-stroke-width:1.5px; -webkit-text-stroke-color: #ff6f00;">call</i>
+                                <span>info@Builza25.com</span>
+                            </div>
+                        </div>
+                        <div class="col3">
+                            <div class="address">
+                                <i class="fa fa-globe" style="font-size:40px; color:transparent; -webkit-text-stroke-width:1.5px; -webkit-text-stroke-color: #E9802F;"></i>
+                                <span>4124 Cimmaron Road, CA 92806</span>
+                            </div>
+                        </div>
+                    </div>
+                    <section id="nav2">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="col">
+                                    <ul>
+                                        <li><a href="#">home</a></li>
+                                        <li><a href="#">about us</a></li>
+                                        <li><a href="#">service</a></li>
+                                        <li><a href="#">faq's</a></li>
+                                        <li><a href="#">gallery</a></li>
+                                        <li><a href="#">contact us</a></li>
+                                    </ul>
+                                </div>
+                                 <div class="col2">
+                                <div class="enquery">
+                                    <button>enquery now</button>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </header>
+
+        <!-- end of nav -->
+
+        <!-- slider -->
+        <div id="carouselExampleInterval" class="carousel slide container-fluid" data-bs-ride="carousel" style="margin-top:-20px;">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="images/download (1).jpg" class="d-block w-100" alt="..." style="height:500px;">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="images/download (2).jpg" class="d-block w-100" alt="..." style="height:500px;">
+    </div>
+    <div class="carousel-item">
+      <img src="images/download (3).jpg" class="d-block w-100" alt="..." style="height:500px;">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- slider-end -->
+
+<!-- about-us -->
+ <section id="about">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="img">
+                    <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-1.jpg" alt="" class="img-fluid w-40 mt-5">
+                </div>
+            </div>
+            <div class="col2" style="margin-top:50px;">
+                <div class="about">
+                    <span style="color: #E9802F; font-weight: bold; text-decoration:underline;">ABOUT-US</span>
+                    <h1>Welcome To A K Fabrication<br> Steel Works</h1>
+                    <p>
+                        Welcome to A K Fabrication Steel Works, Gurgaon, Haryana — your trusted partner for high-quality steel fabrication, design, and installation services. With years of hands-on experience, we specialize in crafting durable, precise, and customized steel solutions for residential, commercial, and industrial needs. From structural fabrication and railing work to gates, sheds, staircases, and architectural steel designs, our team ensures superior workmanship with a commitment to strength, safety, and style. Located in the heart of Gurgaon, we proudly serve clients across Haryana with timely project delivery, transparent communication, and reliable service. At A K Fabrication Steel Works, we turn your concepts into long-lasting steel structures built to perfection. Your satisfaction is our priority.
+                    </p>
+                    <p style="color: #E9802F; font-weight: bold;">Read More >></p>
+                </div>
+            </div>
+        </div>
+    </div>
+ </section>
+
+ <!-- end of about us -->
+  <!-- service -->
+
+  <section id="service">
+    <div class="container">
+        <div class="row">
+            <p style="color: #E9802F; font-weight: bold; text-decoration:underline; text-align: center;" class="mt-5">Services</p>
+            <div class="col">
+                <div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="https://akfabricationworks.co.in/galll/Services-Img/gall-14.jpg" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">Steel Pipe</h5>
+    <p class="card-text">A K Fabrication delivers strong steel works and durable steel pipes.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #E9802F; border:none;">Learn More >></a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="https://akfabricationworks.co.in/galll/Services-Img/gall-15.jpg" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">Sheet Metal Parts</h5>
+    <p class="card-text">A K Fabrication delivers reliable steel works and precision sheet metal parts.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #E9802F; border:none;">Learn More >></a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="https://akfabricationworks.co.in/galll/Services-Img/gall-17.jpg" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">SS Grilles</h5>
+    <p class="card-text">SS Grilles and A K Fabrication provide durable, reliable steel.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #E9802F; border:none;">Learn More >></a>
+  </div>
+</div>
+<div class="card" style="width: 18rem; margin-top:10px;">
+  <img class="card-img-top" src="https://akfabricationworks.co.in/galll/Services-Img/gall-18.jpg" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">Iron Benches</h5>
+    <p class="card-text">Premium iron benches designed by A K Fabrication with superior strength.
+
+</p>
+    <a href="#" class="btn btn-primary" style="background-color: #f16900; border:none;">Learn More >></a>
+  </div>
+</div>
+<div class="card" style="width: 18rem; margin-top:10px;">
+  <img class="card-img-top" src="https://akfabricationworks.co.in/galll/Services-Img/gall-19.jpg" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">Pot Stand</h5>
+    <p class="card-text">A K Fabrication designs sturdy steel pot stands for modern homes.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #ff6f00; border:none;">Learn More >></a>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem; margin-top:10px;">
+  <img class="card-img-top" src="https://akfabricationworks.co.in/galll/Services-Img/gall-16.jpg" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">Designer Grill</h5>
+    <p class="card-text">Premium designer grills crafted by A K Fabrication with unmatched steel quality.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #f76b00; border:none;">Learn More >></a>
+  </div>
+</div>
+            </div>
+        </div>
+    </div>
+  </section>
+    <!-- Experience -->
+  <section id="exp" class="mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="exp">
+                    <i class="fa fa-clock-o" style="font-size:48px; color:transparent; -webkit-text-stroke-width:2.5px; -webkit-text-stroke-color: #ff6f00;"></i>
+                    <span>25 Years Of Experience</span>
+                </div>
+                <div class="exp">
+                   <i class="material-icons" style="font-size:48px; color:transparent; -webkit-text-stroke-width:2.5px; -webkit-text-stroke-color: #ff6f00;">person</i>
+                    <span>Experienced Workers</span>
+                </div>
+                <div class="exp">
+                    <i class="fa fa-trophy" style="font-size:48px; color:transparent; -webkit-text-stroke-width:2.5px; -webkit-text-stroke-color: #ff6f00;"></i>
+                    <span>45+ Awards Win</span>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+<!-- Why Choose Us? -->
+
+  <section id="Why-Choose-Us">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="Why-Choose-Us">
+                    <span style="">Why Choose Us?</span>
+                    <h1 style="color:white;">We Are A K Fabrication Steel Works</h1>
+                    <p style="color:white;">A K Fabrication Steel Works in Gurgaon, Haryana specializes in high-quality steel fabrication, MS/SS welding, structural work, gates, railings, staircases, sheds, and custom metal designs. With skilled workmanship, durable materials, and on-time delivery, they provide reliable steel solutions for residential, commercial, and industrial projects.</p>
+                </div>
+            </div>
+            <div class="col2">
+                <div class="img">
+                    <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-33.jpg" alt="" style="margin-top: 5%;">
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- gallery -->
+   <section id="gallery">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div>
+                    <p style="color: #E9802F; font-weight:bold; text-decoration: underline; text-align: center; margin-top:50px; margin-bottom:50px;">GALLERY</p>
+                </div>
+                <div class="gallery">
+                        <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-3.jpg" alt="">
+                        <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-4.jpg" alt="">
+                        <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-5.jpg" alt="">
+                        <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-6.jpg" alt="">
+                        <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-7.jpg" alt="">
+                        <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-8.jpg" alt="">
+                </div>
+                <button style="border-radius:50px; margin-top:20px; margin-left:450px;">view more >></button>
+            </div>
+        </div>
+    </div>
+   </section>
+
+   <!-- contact Us -->
+    <section id="contact-us">
+        <div class="container">
+            <div class="row">
+                <div>
+                    <p style="font-weight:bold; color: #E9802F; text-decoration: underline; text-align:center; margin-top:50px;">Contact Us</p>
+                </div>
+                <div class="col" style="margin-top:100px;">
+                    <div class="contact-us" style="display:flex; align-items:center; gap:10px;">
+                     <i class="material-icons" style="font-size:60px; color:transparent; -webkit-text-stroke-width:2.5px; -webkit-text-stroke-color: #ff6f00;">call</i>
+                        <h4 style="margin-right:50px;">Call Us</h4>
+                        <h6 style="margin-top:50px; margin-left:-12%;">+91-92054 85364</h6>
+                    </div>
+                </div>
+                <div class="col2" style="margin-top:50px;">
+                    <div class="contact-us" style="display:flex; align-items:center; gap:10px;">
+                     <i class="fa fa-envelope" style="font-size:60px; color:transparent; -webkit-text-stroke-width:2.5px; -webkit-text-stroke-color: #ff6f00;"></i>
+                        <h4 style="margin-right:70px;">Email Us</h4>
+                        <h6 style="margin-top:50px; margin-left:-14%;">khanaalam65899@gmail.com</h6>
+                    </div>
+                </div>
+                <div class="col2" style="margin-top:50px;   ">
+                    <div class="contact-us" style="display:flex; align-items:center; gap:10px;">
+                        <i class="fa fa-map-marker" style="font-size:60px; color:transparent; -webkit-text-stroke-width:2.5px; -webkit-text-stroke-color: #ff6f00;"></i>
+                        <h4 style="margin-right:70px;">Visit Us</h4>
+                        <h6 style="margin-top:50px; margin-left:-14%;">Emerald Hills Rd, Sector 65, Gurugram, Haryana 122001</h6>
+                    </div>
+                </div>
+            </div>
+            <!-- form -->
+             <section id="form" style="margin-left:50%; margin-top:-30%;">
+                <div class="row">
+                    <div class="col">
+                        <div class="form">
+                            <form method="post" style="display:grid; grid-template-columns:repeat(2, 1fr); gap:50px; width:60%;">
+                                <input type="text" placeholder="Full Name" style="grid-column:span 2; padding: 10px 8px;">
+                                <input type="tel" placeholder="Phone Number" >
+                                <input type="text" placeholder="Email address" style="grid-column:span 2; padding:10px 8px;">
+                                <input type="text" placeholder="Subject">
+                                <textarea name="" id="" placeholder="Write Your Message" style="grid-column: span 4; padding:10px 0; border:none;"></textarea>
+                                <button style="width:100%; padding:0 100px; border-radius:0;">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+             </section>
+        </div>
+    </section>
+    <!-- Faq's -->
+    <section id="Faq">
+        <div class="container">
+            <div class="row" style="margin-top:50px;">
+                <div class="col" style="display:grid; grid-template-columns:repeat(2, 1fr); align-items:center;">
+                    <div class="img">
+                        <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-24.jpg" alt="" class="img-fluid">
+                    </div>
+                    <ol type="1" style="font-weight:700; font-size:18px; display:grid; gap:45px; margin-top:20px; color:#2C3E50;">
+                        <li>What services does A K Fabrication Steel Works provide?</li>
+                        <li>Do you provide custom design fabrication?</li>
+                        <li>What areas do you serve?</li>
+                        <li>How can I request a quotation?</li>
+                        <li>Do you offer on-site fabrication services?</li>
+                        <li>What materials do you work with?</li>
+                        <li>Do you provide installation?</li>
+                    </ol>
+                </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- footer -->
+     <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer">
+                    <h2>A K Fabrication Steel Works</h2>
+                    <p>A K Fabrication Steel Works, Gurgaon, Haryana — your trusted partner for high-quality steel fabrication, design, and installation services. With years of hands-on experience, we specialize in crafting durable, precise, and customized steel solutions for residential, commercial, and industrial needs.</p>
+                <h4>View on Google Maps</h4>
+                </div>
+                </div>
+<div class="col2">
+    <h2>Useful Links</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About Us</a></li>
+   <li> <a href="#">Faq's</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#">Contact Us</a></li>
+  </ul>
+</div>
+
+<div class="col3">
+    <h2>Important Links</h2>
+    <div class="important-link">
+        <div class="link">
+            <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-20.jpg" alt="img" class="img-fluid">
+        <span>SS Stairs</span>
+        </div>
+        <div class="link">
+            <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-21.jpg" alt="img" class="img-fluid">
+        <span>Welding Wire</span>
+        </div>
+        <div class="link">
+            <img src="https://akfabricationworks.co.in/galll/Services-Img/gall-22.jpg" alt="img" class="img-fluid">
+        <span>Iron Frames</span>
+        </div>
+    </div>
+</div>
+
+<div class="col4">
+    <h2>Get in touch</h2>
+    <div class="get-in-touch">
+        <div class="touch">
+        <i class="fa fa-map-marker" style="font-size:20px; color:white; "></i>
+        <p>Emerald Hills Rd, Sector 65,Gurugram,Haryana 122001</p>
+        </div>
+         <div class="touch">
+        <i class="fa fa-phone" style="font-size:20px; color:white;"></i>
+        <p>+91-92054 85364</p>
+        </div>
+         <div class="touch">
+        <i class="fa fa-envelope" style="font-size:20px; color:white; "></i>
+        <p>khanaalam65899@gmail.com</p>
+        </div>
+    </div>
+</div>
+<p>Copyright © 2025 A K Fabrication Steel Works. All Rights Reserved | Designed By: Branding Height</p>
+            </div>
+        </div>
+     </footer>
+</body>
+</html>
